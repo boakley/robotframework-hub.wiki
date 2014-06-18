@@ -2,3 +2,4 @@ The robot framework hub is designed to work with the [robot framework plugin](ht
 
 For more information on the robot framework plugin for brackets see https://github.com/boakley/brackets-robotframework
 
+![brackets](images/brackets-code-completion.png)
