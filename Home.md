@@ -34,4 +34,4 @@ Features planned for later releases include:
 
 ### More information
 
-Want to learn more? Visit https://github.com/boakley/robotframework-hub/wiki
+Want to look at the source? Check it out here: https://github.com/boakley/robotframework-hub
