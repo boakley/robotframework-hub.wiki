@@ -1,4 +1,4 @@
-The <b>Robot Framework Hub</b> is a lightweight webserver that provides access to your robot framework test assets. Over time, the hub will be expanded to provide services such as a web-based test runner, reporting tools, and tools to aid in the creation of test cases and keywords. 
+The <b>Robot Framework Hub</b> is a lightweight, zero-configuration web server that provides access to the robot framework test assets on your workstation. Over time, the hub will be expanded to provide services such as a web-based test runner, reporting tools, and tools to aid in the creation of test cases and keywords. 
 
 <a href="https://github.com/boakley/robotframework-hub/wiki/Screenshots">
 <img src="https://raw.githubusercontent.com/wiki/boakley/robotframework-hub/images/hub-home_thumbnail.jpg"></img>
