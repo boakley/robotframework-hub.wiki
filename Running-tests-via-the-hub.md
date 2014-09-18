@@ -24,6 +24,7 @@ Returns a JSON document like:
     {
       running: false,
       status: <exit code>
+      config: <the dictionary that was POSTed to create the job>
     }
 
 ### Get stdout/stderr:
@@ -67,3 +68,7 @@ Returns a web page with the command that was run, the status, and the normal con
     GET /jobs/<job id>/report.html
     GET /jobs/<job id>/output.xml
 
+
+## Open questions
+
+Should creating a job automatically start it, or should that be a two-step process? ie: create it in one step, then call the "start" method in a separate call. This would make it possible to define a job and then run it as many times as you want. 
