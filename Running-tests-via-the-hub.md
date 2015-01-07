@@ -1,4 +1,6 @@
-This page contains random thoughts about how to execute robot tests via the hub
+This page contains random thoughts about how to execute robot tests via the hub. 
+
+**Note: none of this has been implemented yet**
 
 ## Restful interface
 
