@@ -10,3 +10,8 @@ For example, if you have keywords in `/projects/automation/keywords`, you could 
 
     $ python -m rfhub /projects/automation/keywords
 
+### Defining the network interface
+
+By default the hub runs on localhost, meaning it can only be accessed from that machine. You can specify a different interface with the `--interface` (or `-i`) option if you want to expose the hub to other systems on your network. For example:
+
+    $ python -m rfhub --interface 0.0.0.0 /projects/automation/keywords
