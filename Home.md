@@ -18,7 +18,7 @@ For more information see [[Installation]]
 
 ### It integrates with the amazing brackets editor
 
-Install the [robot framework extension](https://github.com/boakley/brackets-robotframework) for the open source [brackets](http://www.brackets.io) editor, and it will use the hub to get code completion information. For more information see [[Integration With brackets]]
+Install the [robot framework extension](https://github.com/boakley/brackets-robotframework) for the open source [brackets](http://www.brackets.io) editor, and it will use the hub to get code completion information as well as keyword documentation. For more information see [[Integration With brackets]]
 
 
 ### This is only the beginning...
